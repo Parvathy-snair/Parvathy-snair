@@ -2,7 +2,7 @@
 ECE Student | Front-End Developer | Artist 
 
 📍 Kerala, India  
-📧 parvathy.email@example.com  
+📧 parvathysnair.geetha@gmail.com
 🔗 [LinkedIn](https://www.linkedin.com/in/parvathy-s-nair-a9813a292/) | [GitHub](https://github.com/Parvathy-snair) | [Instagram](https://www.instagram.com/parvathy1454)  | [Instagram – Art](https://www.instagram.com/artbyparvathy) 
 
 ---
