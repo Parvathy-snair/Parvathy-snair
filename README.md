@@ -35,14 +35,6 @@ AI/ML • IoT • Embedded Systems • UI/UX Design • Frontend Development •
 
 ## 📂 Featured Projects
 
-### 🔹 EduBotics – Offline AI Teaching Assistant
-✔ Fully offline AI chatbot (Text, Voice, Image)  
-✔ Quiz generation with evaluation  
-✔ OCR + voice recognition  
-✔ OpenVINO optimized CPU inference  
-✔ Privacy-first AI learning system  
-
----
 
 ### 🔹 BhashaBridge – Offline Multilingual Speech Translator
 ✔ Offline speech-to-speech translation  
@@ -53,20 +45,21 @@ AI/ML • IoT • Embedded Systems • UI/UX Design • Frontend Development •
 
 ---
 
+### 🔹 EduBotics – Offline AI Teaching Assistant
+✔ Fully offline AI chatbot (Text, Voice, Image)  
+✔ Quiz generation with evaluation  
+✔ OCR + voice recognition  
+✔ OpenVINO optimized CPU inference  
+✔ Privacy-first AI learning system  
+
+---
+
 ### 🔹 HELMOTECH – IoT Smart Helmet
 ✔ Lane detection using ESP32-CAM  
 ✔ Accident detection using MPU6050  
 ✔ Alcohol detection with ignition control  
 ✔ GPS-based emergency alert system  
-✔ IoT-based rider safety solution  
-
----
-
-### 🔹 Real-Time Sign Language to Speech Converter
-✔ ASL gesture recognition using OpenCV  
-✔ Real-time text and speech output  
-✔ GUI-based interface  
-✔ Assistive communication technology  
+✔ IoT-based rider safety solution   
 
 ---
 
@@ -76,6 +69,14 @@ AI/ML • IoT • Embedded Systems • UI/UX Design • Frontend Development •
 ✔ Emergency override logic  
 ✔ FSM-based digital design  
 ✔ Implemented on FPGA hardware  
+
+---
+
+### 🔹 Real-Time Sign Language to Speech Converter
+✔ ASL gesture recognition using OpenCV  
+✔ Real-time text and speech output  
+✔ GUI-based interface  
+✔ Assistive communication technology 
 
 ---
 
