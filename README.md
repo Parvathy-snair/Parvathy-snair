@@ -1,5 +1,5 @@
 # 💻 Parvathy S Nair
-Final Year Electronics & Communication Engineering Student | AI • IoT • Embedded Systems | UI/UX Designer | Frontend Developer | Artist  
+Final Year Electronics & Communication Engineering Student | Embedded Systems • AI • FPGA • IoT | UI Designer | Frontend Developer | Artist
 
 📍 Kerala, India  
 📧 parvathysnair.geetha@gmail.com  
@@ -8,30 +8,27 @@ Final Year Electronics & Communication Engineering Student | AI • IoT • Embe
 ---
 
 ## 🚀 About Me
-I’m a Final Year Electronics and Communication Engineering student passionate about building intelligent systems that combine **AI, IoT, embedded systems, and user-centered design**. I enjoy developing real-world solutions that integrate hardware and software while also focusing on intuitive UI/UX.
+I’m a Final Year Electronics and Communication Engineering student passionate about building intelligent electronic systems combining embedded systems, AI, FPGA, and IoT. I enjoy developing real-world solutions that integrate hardware and software, while also focusing on intuitive UI/UX and user-centered design.
 
 Alongside engineering, I’m also an **artist**, and creativity plays a key role in how I approach design, problem-solving, and frontend development.
 
 ---
-
 ## 🛠 Tech Stack
 
 ### Languages
-Python • C • HTML • CSS • JavaScript • Verilog
+Python • C • Verilog • HTML • CSS 
 
 ### AI / ML / Computer Vision
-OpenCV • TensorFlow • HuggingFace • Transformers • OpenVINO • OCR • Vosk
+OpenCV • TensorFlow • HuggingFace • Transformers • OpenVINO • OCR • Vosk • YOLOv11n
 
 ### Embedded & IoT
-ESP32 • Arduino • Sensors (MPU6050, MQ3, GPS) • FPGA • FSM Design
+ESP32 • Arduino • Raspberry Pi 5 • Sensors (MPU6050, MQ3, PIR, GPS) • FPGA • FSM Design 
 
 ### Tools & Frameworks
-Git • Figma • Streamlit • Flask • Xilinx ISE • Vivado
+Git • Figma • Streamlit • Flask • Xilinx ISE • Vivado • VS Code
 
 ### Areas of Interest
-AI/ML • IoT • Embedded Systems • UI/UX Design • Frontend Development • Digital Design • Computer Vision
-
----
+Embedded Systems • AI • FPGA • IoT • Digital Design • Computer Vision • UI Design • Frontend Development
 
 ## 📂 Featured Projects
 
